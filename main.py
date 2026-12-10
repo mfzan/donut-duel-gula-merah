@@ -9,10 +9,8 @@ to stdout. Deterministic: same output on every run.
 RECIPE = """DONUT DUEL: GULA MERAH-SANTAN GLAZED DONUTS
 ================================================
 Soft, pillowy yeast donuts dipped in a warm palm-sugar and coconut-milk
-glaze, scattered with toasted coconut and a pinch of flaky sea salt.
-Sweet, salty, a little smoky — the donut you make tonight and crave
-again tomorrow. Makes 12 donuts. Total time: about 2 hours 30 minutes
-(mostly hands-off proving).
+glaze, scattered with toasted coconut and flaky sea salt — the donut
+you make tonight and crave again tomorrow. Makes 12 donuts.
 
 INGREDIENTS
 -----------
@@ -22,7 +20,7 @@ For the dough:
   - 60 g caster sugar (1/4 cup)
   - 8 g fine sea salt (1 1/2 teaspoons)
   - 1 large egg, at room temperature (about 50 g)
-  - 250 ml whole milk, lukewarm (1 cup) — see note below
+  - 250 ml whole milk, lukewarm (1 cup)
   - 60 g unsalted butter, softened (4 tablespoons)
   - 1 teaspoon vanilla extract
   - Neutral oil for frying (sunflower or vegetable), about 1 litre
